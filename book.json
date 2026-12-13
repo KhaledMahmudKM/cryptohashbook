@@ -6,6 +6,7 @@
   "version": "1.1",
   "description": "A concise, hands-on book on cryptographic hashes with live in-browser calculators.",
   "homeUrl": "https://khaledmahmudkm.github.io/stacks/",
+  "url": "https://khaledmahmudkm.github.io/CryptoHashBook/",
   "logo": "assets/logo.svg",
   "math": false,
   "styles": [
@@ -19,5 +20,9 @@
     "assets/book.js"
   ],
   "palette": "moss",
-  "_comment": "palette options are: moss, harbor, lagoon, sepia, clay"
+  "_comment": "palette options are: moss, harbor, lagoon, sepia, clay",
+  "stacks": {
+    "type": "book",
+    "summary":"A concise, hands-on book on cryptographic hashes with live in-browser calculators."
+  }
 }
