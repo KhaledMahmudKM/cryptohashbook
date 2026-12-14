@@ -6,7 +6,7 @@
   "version": "1.1",
   "description": "A concise, hands-on book on cryptographic hashes with live in-browser calculators.",
   "homeUrl": "https://khaledmahmudkm.github.io/stacks/",
-  "url": "https://khaledmahmudkm.github.io/CryptoHashBook/",
+  "url": "https://khaledmahmudkm.github.io/cryptohashbook/",
   "logo": "assets/logo.svg",
   "math": false,
   "styles": [
